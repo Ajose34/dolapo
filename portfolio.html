@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ibrahim HANDU — Chartered Accountant</title>
+<link rel="stylesheet" href="portfolio.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Ibrahim <span>HANDU</span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#documents">Portfolio</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Chartered Accountant · Lagos, Nigeria</div>
+    <h1>Financial clarity<br/>for <em>ambitious</em><br/>businesses.</h1>
+    <p class="hero-desc"><!--Over 14 years delivering precise financial oversight, strategic tax planning, and audit excellence to SMEs, corporates, and high-net-worth individuals across West Africa.-->An accounting graduate with a strong passion for financial modeling, valuation, and corporate finance strategy. My experience spans developing 3-statement FP&A models, Project models , DCF valuations models across diverse sectors.</p>
+    <div class="btn-group">
+      <a href="#documents" class="btn btn-primary">View Portfolio ↓</a>
+      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </div>
+  <!-- <div class="hero-visual">
+    <div class="stats-card">
+      <div class="stats-grid">
+        <div><div class="stat-num">14<span>+</span></div><div class="stat-label">Years experience</div></div>
+        <div><div class="stat-num">200<span>+</span></div><div class="stat-label">Clients served</div></div>
+        <div><div class="stat-num">₦4B<span>+</span></div><div class="stat-label">Assets managed</div></div>
+        <div><div class="stat-num">98<span>%</span></div><div class="stat-label">Client retention</div></div>
+      </div>
+      <div class="cert-row">
+        <span class="cert-badge">ACA</span>
+        <span class="cert-badge">ICAN</span>
+        <span class="cert-badge">ACCA</span>
+        <span class="cert-badge">CPA</span>
+        <span class="cert-badge">CFE</span>
+      </div>
+    </div>
+  </div> -->
+</section>
+
+<!-- SERVICES -->
+<!-- <section id="services" class="alt">
+  <div class="section-header">
+    <div class="eyebrow">What I offer</div>
+    <h2>Comprehensive <em>financial services</em></h2>
+    <p class="sec-desc">Tailored solutions across audit, tax, advisory, and reporting — built to meet IFRS and Nigerian GAAP standards.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc"><div class="svc-icon">⚖</div><h3>Audit & Assurance</h3><p>Independent statutory audits, internal control reviews, and compliance assessments that build stakeholder confidence.</p></div>
+    <div class="svc"><div class="svc-icon">◈</div><h3>Tax Planning</h3><p>Corporate and personal income tax advisory, FIRS compliance, transfer pricing documentation, and VAT management.</p></div>
+    <div class="svc"><div class="svc-icon">⬡</div><h3>Financial Reporting</h3><p>IFRS-compliant financial statements, management accounts, and consolidated group reporting for listed and unlisted entities.</p></div>
+    <div class="svc"><div class="svc-icon">◇</div><h3>CFO Advisory</h3><p>Fractional CFO services including budgeting, cash flow forecasting, investor relations support, and board reporting.</p></div>
+    <div class="svc"><div class="svc-icon">△</div><h3>Forensic Accounting</h3><p>Fraud investigation, dispute resolution, asset tracing, and litigation support for legal and regulatory proceedings.</p></div>
+    <div class="svc"><div class="svc-icon">○</div><h3>Business Valuation</h3><p>DCF, comparable company, and asset-based valuations for M&A transactions, fundraising rounds, and corporate restructuring.</p></div>
+  </div>
+</section> -->
+
+<!-- DOCUMENTS -->
+<section id="documents">
+  <div class="docs-top">
+    <div>
+      <div class="section-header" style="margin-bottom:0">
+        <div class="eyebrow">Work samples</div>
+        <h2>Document <em>portfolio</em></h2>
+        <p class="sec-desc">Representative work samples — view only. All sensitive data has been anonymised.</p>
+      </div>
+    </div>
+    <div class="lock-badge">🔒 View only · No download</div>
+  </div>
+  <div class="doc-tabs">
+    <button class="tab on" onclick="switchTab('excel',this)">Excel Models</button>
+    <button class="tab" onclick="switchTab('pdf',this)">PDF Reports</button>
+  </div>
+
+  <div class="doc-panel on" id="panel-excel">
+    <div class="doc-card">
+      <div class="doc-top">
+        <div class="doc-ico xl">XLSX</div>
+        <div><div class="doc-title">12-Month Cash Flow Forecast</div>
+        <div class="doc-sub">FY 2024 · Manufacturing SME</div>
+      </div>
+    </div>
+      <div class="doc-foot">
+        <span class="doc-tag">Cash Flow</span>
+        <a href="https://ajose34.github.io/portfolio/" target="_blank" class="view-btn">View</a>
+      </div>
+    </div>
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico xl">XLSX</div><div><div class="doc-title">Profit & Loss Statement</div><div class="doc-sub">Q3 2024 · Retail Group</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">P&L</span><button class="view-btn" onclick="openDoc('pnl')">View</button></div>
+    </div>
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico xl">XLSX</div><div><div class="doc-title">Budget vs. Actuals Tracker</div><div class="doc-sub">Annual · FMCG Client</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">Budget</span><button class="view-btn" onclick="openDoc('budget')">View</button></div>
+    </div>
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico xl">XLSX</div><div><div class="doc-title">DCF Valuation Model</div><div class="doc-sub">M&A Advisory · Fintech Target</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">Valuation</span><button class="view-btn" onclick="openDoc('dcf')">View</button></div>
+    </div>
+  </div>
+
+  <div class="doc-panel" id="panel-pdf">
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico pd">PDF</div><div><div class="doc-title">Statutory Audit Report</div><div class="doc-sub">FY 2023 · Anonymised Entity</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">Audit</span><button class="view-btn" onclick="openDoc('audit')">View</button></div>
+    </div>
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico pd">PDF</div><div><div class="doc-title">Tax Compliance Summary</div><div class="doc-sub">CIT & VAT · 2023 Filing</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">Tax</span><button class="view-btn" onclick="openDoc('tax')">View</button></div>
+    </div>
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico pd">PDF</div><div><div class="doc-title">Business Valuation Report</div><div class="doc-sub">M&A Target · Redacted</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">Valuation</span><button class="view-btn" onclick="openDoc('valuation')">View</button></div>
+    </div>
+    <div class="doc-card">
+      <div class="doc-top"><div class="doc-ico pd">PDF</div><div><div class="doc-title">Management Accounts Q4</div><div class="doc-sub">Quarterly Report · 2023</div></div></div>
+      <div class="doc-foot"><span class="doc-tag">Management Accounts</span><button class="view-btn" onclick="openDoc('mgmt')">View</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<!-- <section id="testimonials" class="alt">
+  <div class="section-header">
+    <div class="eyebrow">Client voices</div>
+    <h2>What clients <em>say</em></h2>
+  </div>
+  <div class="tgrid">
+    <div class="tcard">
+      <div class="tquote">"</div>
+      <p class="ttext">Ibrahim transformed our financial reporting process. The clarity he brought to our board-level presentations directly contributed to securing our Series A funding.</p>
+      <div class="tauthor">Chukwuemeka Eze</div>
+      <div class="trole">CEO, TechBridge Nigeria</div>
+    </div>
+    <div class="tcard">
+      <div class="tquote">"</div>
+      <p class="ttext">His audit team identified material misstatements our previous auditors had missed for two consecutive years. Thorough, professional, and discreet.</p>
+      <div class="tauthor">Funmi Adeyemi</div>
+      <div class="trole">CFO, Lagoon Retail Group</div>
+    </div>
+    <div class="tcard">
+      <div class="tquote">"</div>
+      <p class="ttext">We saved ₦18M in avoidable tax through his transfer pricing documentation. The investment in his advisory service paid for itself many times over.</p>
+      <div class="tauthor">Dr. Kabiru Musa</div>
+      <div class="trole">MD, NorthStar Holdings</div>
+    </div>
+  </div>
+</section> -->
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <div class="eyebrow">Let's talk</div>
+    <h2>Start a <em>conversation</em></h2>
+  </div>
+  <div class="cinfo">
+    <div class="citem">
+      <div class="cicon">✉</div>
+      <div><div class="clabel">Email</div><div class="cval">ibrahim@handucpa.ng</div></div>
+    </div>
+    <div class="citem">
+      <div class="cicon">☏</div>
+      <div><div class="clabel">Phone</div><div class="cval">+234 (0)802 345 6789</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo">Ibrahim HANDU CPA</div>
+  <p>© 2025 · All rights reserved · ACA · ICAN · ACCA</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-bg no-copy" id="docModal" oncontextmenu="return false;">
+  <div class="modal">
+    <div class="modal-hd">
+      <span class="modal-title" id="modalTitle">Document</span>
+      <div class="modal-ctrls">
+        <span class="vo-badge">🔒 View only</span>
+        <button class="modal-x" onclick="closeModal()">✕</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="portfolio.js"></script>
+</body>
+</html>
